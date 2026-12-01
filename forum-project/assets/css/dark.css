@@ -1,0 +1,516 @@
+html.dark-mode .pfp-trigger:hover .user-avatar,
+html.dark-mode .user-dropdown.open .pfp-trigger .user-avatar {
+    outline-color: rgba(255, 255, 255, 0.55);
+}
+
+html.dark-mode .admin-stat-icon.icon-users {
+    background: rgba(56, 189, 248, 0.16);
+    color: #38bdf8;
+}
+
+html.dark-mode .admin-stat-icon.icon-categories {
+    background: rgba(52, 211, 153, 0.16);
+    color: #34d399;
+}
+
+html.dark-mode .admin-stat-icon.icon-topics {
+    background: rgba(251, 191, 36, 0.16);
+    color: #fbbf24;
+}
+
+html.dark-mode .admin-stat-icon.icon-replies {
+    background: rgba(167, 139, 250, 0.16);
+    color: #a78bfa;
+}
+
+html.dark-mode .admin-chart-head h2,
+html.dark-mode .logo,
+html.dark-mode .card h2 a,
+html.dark-mode .main-topic-title,
+html.dark-mode .comments-header h2,
+html.dark-mode .user-dropdown-item,
+html.dark-mode .action-dropdown-item,
+html.dark-mode .settings-title,
+html.dark-mode .settings-section-heading,
+html.dark-mode .settings-row-label,
+html.dark-mode .settings-tab:hover,
+html.dark-mode .settings-tab.active,
+html.dark-mode .profile-top-names h1,
+html.dark-mode .profile-sidebar-name,
+html.dark-mode .profile-stat-value,
+html.dark-mode .admin-stat-value,
+html.dark-mode .feed-item-meta strong,
+html.dark-mode h1,
+html.dark-mode h2,
+html.dark-mode h3 {
+    color: #f8fafc;
+}
+
+html.dark-mode .admin-chart-sub,
+html.dark-mode .admin-chart-legend,
+html.dark-mode .admin-chart-empty {
+    color: #94a3b8;
+}
+
+html.dark-mode .legend-dot.dot-topics {
+    background: #fbbf24;
+}
+
+html.dark-mode .legend-dot.dot-replies {
+    background: #38bdf8;
+}
+
+html.dark-mode .legend-dot.dot-this-week {
+    background: #38bdf8;
+}
+
+html.dark-mode .legend-dot.dot-last-week {
+    background: #34d399;
+}
+
+html.dark-mode body {
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+html.dark-mode .navbar,
+html.dark-mode .card,
+html.dark-mode .card.nested-reply,
+html.dark-mode .main-topic-card,
+html.dark-mode .feed-item-card,
+html.dark-mode .profile-sidebar-card,
+html.dark-mode .recent-posts-card,
+html.dark-mode .admin-stat-card,
+html.dark-mode table,
+html.dark-mode th,
+html.dark-mode .footer,
+html.dark-mode .user-dropdown-menu,
+html.dark-mode .notif-dropdown-menu,
+html.dark-mode .action-dropdown-menu {
+    background: #1e293b;
+    color: #e2e8f0;
+    border-color: #334155;
+}
+
+/* Notification Bell & Dropdown (Dark Mode) */
+html.dark-mode .notif-trigger {
+    background: #0f172a;
+    border-color: #334155;
+    color: #cbd5e1;
+}
+
+html.dark-mode .notif-trigger:hover,
+html.dark-mode .notif-dropdown.open .notif-trigger {
+    background: #334155;
+    border-color: #475569;
+    color: #f8fafc;
+}
+
+html.dark-mode .notif-trigger:focus-visible {
+    outline-color: #38bdf8;
+}
+
+html.dark-mode .notif-menu-header {
+    color: #f8fafc;
+    border-bottom-color: #334155;
+}
+
+html.dark-mode .notif-count-pill {
+    color: #38bdf8;
+    background: rgba(56, 189, 248, 0.16);
+}
+
+html.dark-mode .notif-item,
+html.dark-mode .notif-item:visited,
+html.dark-mode .notif-dropdown-menu a.notif-item,
+html.dark-mode .notif-dropdown-menu a.notif-item:visited {
+    background-color: transparent;
+    color: #f8fafc;
+}
+
+html.dark-mode .notif-item.unread,
+html.dark-mode .notif-item.unread:visited {
+    background-color: rgba(56, 189, 248, 0.12);
+    color: #f8fafc;
+}
+
+html.dark-mode .notif-item:hover,
+html.dark-mode .notif-item:focus-visible,
+html.dark-mode .notif-item.unread:hover,
+html.dark-mode .notif-item.unread:focus-visible,
+html.dark-mode .notif-dropdown-menu a.notif-item:hover,
+html.dark-mode .notif-dropdown-menu a.notif-item:focus-visible {
+    background-color: #334155;
+    color: #f8fafc;
+}
+
+html.dark-mode .notif-item:hover .notif-msg,
+html.dark-mode .notif-item:focus-visible .notif-msg {
+    color: #f8fafc;
+}
+
+html.dark-mode .notif-time,
+html.dark-mode .notif-empty {
+    color: #94a3b8;
+}
+
+html.dark-mode .notif-item:hover .notif-time,
+html.dark-mode .notif-item:focus-visible .notif-time {
+    color: #cbd5e1;
+}
+
+/* Right-Side Recent Posts Visited Panel (Dark Mode) */
+html.dark-mode .recent-posts-title {
+    color: #94a3b8;
+}
+
+html.dark-mode .recent-posts-clear {
+    color: #38bdf8;
+}
+
+html.dark-mode .recent-post-item {
+    background: #0f172a;
+    border-color: #334155;
+    color: #f8fafc;
+}
+
+html.dark-mode .recent-post-item:hover {
+    background: #334155;
+    border-color: #475569;
+}
+
+html.dark-mode .recent-post-cat {
+    color: #38bdf8;
+}
+
+html.dark-mode .recent-post-heading {
+    color: #f8fafc;
+}
+
+html.dark-mode .recent-post-meta,
+html.dark-mode .recent-post-stats,
+html.dark-mode .recent-posts-empty {
+    color: #94a3b8;
+}
+
+html.dark-mode .admin-side-drawer {
+    background: #0f172a;
+}
+
+html.dark-mode .admin-workspace.drawer-open .admin-side-drawer {
+    border-right-color: #334155;
+}
+
+html.dark-mode .admin-drawer-link {
+    color: #cbd5e1 !important;
+}
+
+html.dark-mode .admin-drawer-link:hover,
+html.dark-mode .admin-drawer-link.active {
+    background: #1e293b;
+    color: #f8fafc !important;
+}
+
+html.dark-mode .admin-drawer-divider,
+html.dark-mode .user-dropdown-divider {
+    background: #334155;
+}
+
+html.dark-mode .admin-drawer-group-btn {
+    color: #94a3b8;
+}
+
+html.dark-mode .admin-drawer-group-btn:hover {
+    color: #f8fafc;
+}
+
+html.dark-mode .admin-drawer-toggle-btn {
+    background: #1e293b;
+    border-color: #334155;
+    color: #e2e8f0;
+}
+
+html.dark-mode .admin-drawer-toggle-btn:hover {
+    background: #334155;
+    border-color: #475569;
+    color: #f8fafc;
+}
+
+html.dark-mode .back-circle-btn {
+    background: #0f172a;
+    border-color: #334155;
+    color: #e2e8f0 !important;
+}
+
+html.dark-mode .back-circle-btn:hover {
+    background: #334155;
+    border-color: #475569;
+    color: #f8fafc !important;
+}
+
+html.dark-mode .action-dropdown-toggle {
+    background: transparent;
+    color: #cbd5e1;
+    border: none;
+    outline: none;
+}
+
+html.dark-mode .action-dropdown-toggle:hover,
+html.dark-mode .action-dropdown-toggle:focus,
+html.dark-mode .action-dropdown-toggle:focus-visible,
+html.dark-mode .action-dropdown.open .action-dropdown-toggle {
+    background: #475569;
+    color: #f8fafc;
+    border: none;
+    outline: none;
+}
+
+html.dark-mode th {
+    background: #0f172a;
+    color: #cbd5e1;
+}
+
+html.dark-mode .topic-cat-badge {
+    color: #38bdf8;
+}
+
+html.dark-mode .reply-form-card.is-inline-reply {
+    border-left-color: #38bdf8;
+}
+
+html.dark-mode .image-upload-btn {
+    background: #0f172a;
+    border-color: #475569;
+    color: #cbd5e1 !important;
+}
+
+html.dark-mode .image-upload-btn:hover {
+    background: #334155;
+    color: #f8fafc !important;
+    border-color: #64748b;
+}
+
+html.dark-mode .attachment-filename {
+    color: #38bdf8;
+}
+
+html.dark-mode .attachment-clear-btn {
+    color: #94a3b8;
+}
+
+html.dark-mode .attachment-clear-btn:hover {
+    background: rgba(220, 38, 38, 0.2);
+    color: #f87171;
+}
+
+html.dark-mode .nav-link,
+html.dark-mode .topic-meta-line,
+html.dark-mode .composer-file-label,
+html.dark-mode .user-dropdown-item small,
+html.dark-mode .btn-reply-link,
+html.dark-mode .footer,
+html.dark-mode .settings-row-right,
+html.dark-mode .profile-sidebar-handle,
+html.dark-mode .profile-top-names .handle,
+html.dark-mode .feed-item-meta,
+html.dark-mode .feed-empty-text,
+html.dark-mode .profile-stat-label,
+html.dark-mode .admin-stat-label,
+html.dark-mode .post-timestamp,
+html.dark-mode .quoted-text,
+html.dark-mode .file-input-label {
+    color: #94a3b8;
+}
+
+html.dark-mode .comments-header {
+    border-color: #334155;
+}
+
+html.dark-mode .comment-item.is-nested {
+    border-left-color: #64748b;
+}
+
+html.dark-mode .post-author-name,
+html.dark-mode .post-author-name:visited {
+    color: #38bdf8;
+}
+
+html.dark-mode .post-author-name:hover,
+html.dark-mode .post-author-name:visited:hover {
+    color: #7dd3fc;
+}
+
+html.dark-mode .quoted-author,
+html.dark-mode .quoted-author:visited {
+    color: #94a3b8;
+}
+
+html.dark-mode .quoted-author:hover,
+html.dark-mode .quoted-author:visited:hover {
+    color: #38bdf8;
+}
+
+html.dark-mode .reply-form-card {
+    background: #1e293b;
+}
+
+html.dark-mode .post-attachment-img {
+    border-color: #334155;
+}
+
+html.dark-mode .user-profile-badge,
+html.dark-mode .quoted-box,
+html.dark-mode .vote-pill {
+    background: #0f172a;
+    border-color: #334155;
+}
+
+html.dark-mode .user-profile-badge .username,
+html.dark-mode .vote-score {
+    color: #f8fafc;
+}
+
+html.dark-mode form input,
+html.dark-mode form textarea,
+html.dark-mode form select {
+    background: #0f172a;
+    color: #f8fafc;
+    border-color: #475569;
+}
+
+html.dark-mode .user-dropdown-item:hover,
+html.dark-mode .action-dropdown-item:hover,
+html.dark-mode .btn-reply-link:hover {
+    background: #334155;
+}
+
+html.dark-mode .user-dropdown-item.danger:hover,
+html.dark-mode .action-dropdown-item.danger:hover {
+    background: rgba(220, 38, 38, 0.2);
+}
+
+html.dark-mode .post-actions-bar,
+html.dark-mode .settings-tabs,
+html.dark-mode .profile-stats-grid {
+    border-color: #334155;
+}
+
+html.dark-mode .settings-tab.active::after {
+    background: #f8fafc;
+}
+
+html.dark-mode .profile-pill-tab {
+    color: #cbd5e1 !important;
+}
+
+html.dark-mode .profile-pill-tab:hover {
+    background: rgba(148, 163, 184, 0.14);
+    color: #f8fafc !important;
+}
+
+html.dark-mode .profile-pill-tab.active {
+    background: #334155;
+    color: #f8fafc !important;
+}
+
+html.dark-mode .feed-item-body,
+html.dark-mode .profile-sidebar-bio {
+    color: #cbd5e1;
+}
+
+html.dark-mode .btn-secondary-ghost {
+    color: #cbd5e1;
+    border-color: #475569;
+}
+
+html.dark-mode .settings-success {
+    color: #86efac;
+}
+
+html.dark-mode .main-content a,
+html.dark-mode .card a,
+table a {
+    color: #38bdf8;
+}
+
+html.dark-mode .main-content a:hover,
+html.dark-mode .card a:hover,
+table a:hover {
+    color: #bae6fd;
+}
+
+html.dark-mode .main-content a:visited,
+html.dark-mode .card a:visited,
+table a:visited {
+    color: #c084fc;
+}
+
+html.dark-mode .main-content a:visited:hover,
+html.dark-mode .card a:visited:hover,
+table a:visited:hover {
+    color: #d8b4fe;
+}
+
+html.dark-mode .main-content a.btn-primary,
+html.dark-mode .card a.btn-primary,
+table a.btn-primary {
+    color: #ffffff;
+}
+
+html.dark-mode .main-content a.action-dropdown-item.danger,
+html.dark-mode .card a.action-dropdown-item.danger,
+table a.action-dropdown-item.danger {
+    color: #f87171;
+}
+
+/* User Activity Timeframe Filter Pills (Dark Mode) */
+html.dark-mode .activity-range-filters {
+    background: #0f172a;
+    border-color: #334155;
+}
+
+html.dark-mode .activity-filter-btn {
+    color: #94a3b8;
+}
+
+html.dark-mode .activity-filter-btn:hover {
+    background: rgba(51, 65, 85, 0.55);
+    color: #f8fafc;
+}
+
+html.dark-mode .activity-filter-btn:focus-visible {
+    outline-color: #38bdf8;
+}
+
+html.dark-mode .activity-filter-btn.active {
+    background: #1e293b;
+    color: #38bdf8;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+/* Pinned Categories & Pin Icon Button (Dark Mode) */
+html.dark-mode .pinned-count-pill {
+    background: rgba(56, 189, 248, 0.18);
+    color: #38bdf8;
+}
+
+html.dark-mode .pin-category-btn {
+    color: #94a3b8;
+}
+
+html.dark-mode .pin-category-btn:hover,
+html.dark-mode .pin-category-btn:focus-visible {
+    color: #38bdf8;
+    filter: drop-shadow(0 0 7px rgba(56, 189, 248, 0.85));
+    transform: scale(1.08);
+}
+
+html.dark-mode .pin-category-btn.is-pinned {
+    color: #38bdf8;
+    filter: drop-shadow(0 0 6px rgba(56, 189, 248, 0.55));
+}
+
+html.dark-mode .pin-category-btn.is-pinned:hover {
+    filter: drop-shadow(0 0 9px rgba(56, 189, 248, 0.95));
+    transform: scale(1.08);
+}
